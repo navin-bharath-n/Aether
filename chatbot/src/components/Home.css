@@ -1,0 +1,98 @@
+.home-container {
+  display: flex;
+  height: 100vh;
+  background: #f0f2f5;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Sidebar on the left with person icon */
+.person-icon {
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  border-radius: 50%;       /* Make it round */
+  object-fit: cover;        /* Cover the whole area */
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  outline: none;
+}
+
+.person-icon:hover,
+.person-icon:focus {
+  box-shadow: 0 0 10px 2px #1e90ff;
+  transform: scale(1.1);
+  outline: none;
+}
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: #333;
+  border-radius: 8px;
+  padding: 10px;
+  position: absolute;
+  top: 0px;
+  left: 60px;
+  min-width: 200px;
+  box-shadow: 0 2px 10px rgba(48, 47, 47, 0.3);
+  z-index: 10;
+}
+
+.sidebar-menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 5px 8px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.sidebar-menu a:hover {
+  background-color: #1e90ff;
+}
+
+/* Main content centered */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.logo {
+  width: 120px;
+  height: 120px;
+  background: url(https://img.freepik.com/free-vector/chatbot-chat-message-vectorart_78370-4104.jpg?ga=GA1.1.462287088.1743610149&semt=ais_items_boosted&w=740);
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 20px;
+  animation: rotateSquare 6s linear infinite;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(30, 144, 255, 0.6);
+}
+
+@keyframes rotateSquare {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+h1 {
+  margin: 0 0 10px 0;
+  color: #222;
+  font-weight: 700;
+  font-size: 2.5rem;
+}
+
+p {
+  color: #555;
+  font-size: 1.2rem;
+}

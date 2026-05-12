@@ -1,0 +1,18 @@
+body.dark-theme {
+  background-color: #1f2937;
+  color: #f9fafb;
+}
+
+.dark-theme .chat-box {
+  background-color: #374151;
+  color: white;
+}
+
+.dark-theme .chat-input {
+  background-color: #4b5563;
+  color: white;
+}
+
+.dark-theme .chat-messages {
+  background-color: #1f2937;
+}
